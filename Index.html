@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <link rel="stylesheet" href="/src/input.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Cars-Page</title>
+  </head>
+  <body class="bg-[#181818] font-[Kadwa] max-w-[1600px] m-auto">
+    <!-- Header Section Start -->
+    <header>
+      <!-- Menu Section Start -->
+      <nav class="w-full md:flex items-center justify-center gap-3 hidden">
+        <div>
+          <img src="/assets/images/Black-Logo.png" alt="" width="54px" />
+        </div>
+        <section class="w-[65%]">
+          <section class="flex justify-center">
+            <div class="w-full flex justify-between items-center">
+              <div>
+                <p class="text-[#939697] font-thin">
+                  <i class="fas fa-location-dot text-[#FF9549]"></i>
+                  Yaroslavskoye Highway, Building 2B, Structure 3 (MKAD, 95 km)
+                </p>
+              </div>
+              <div class="flex gap-6">
+                <p class="text-white font-thin">
+                  <i class="fas fa-gear text-[#FF9549]"></i> Book a service
+                  appointment
+                </p>
+                <p class="text-white font-thin">
+                  <i class="fab fa-cloudscale text-[#FF9549]"></i> Test drive
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section class="flex justify-center mt-2">
+            <div class="w-full h-0.5 bg-[#FFFFFF33]"></div>
+          </section>
+
+          <section class="flex justify-center">
+            <div class="flex items-center justify-between w-full">
+              <div class="flex items-center gap-4">
+                <h2 class="text-white font-bold text-2xl">AVTORUS TANK</h2>
+                <div class="w-px h-[22px] bg-[#FFFFFF33]"></div>
+                <p class="text-[#FFFFFF] font-thin">Official dealer</p>
+              </div>
+              <div>
+                <div class="flex justify-center items-center gap-4">
+                  <div>
+                    <p class="text-white text-xl">+7 (999) 999-99-99</p>
+                    <div class="flex gap-1 items-center">
+                      <div class="w-1.5 h-1.5 bg-[#00D154] rounded-4xl"></div>
+                      <p class="text-[#00D154] font-thin">We are in touch</p>
+                    </div>
+                  </div>
+                  <label
+                    for="PhoneModal"
+                    class="bg-[#FF9549] w-[196px] h-[42px] rounded-2xl hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer flex justify-center items-center gap-2"
+                  >
+                    <i class="fas fa-phone"></i> Request a call
+                  </label>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </nav>
+      <!-- Menu Section End -->
+
+      <!-- Mobile Menu Start -->
+      <nav
+        class="w-full md:hidden flex items-center justify-between p-2 sticky top-0 bg-[#181818]"
+      >
+        <div class="flex justify-center items-center gap-2">
+          <div>
+            <img src="/assets/images/Black-Logo.png" alt="" width="54px" />
+          </div>
+          <div>
+            <h2 class="text-white font-bold text-[20px]">
+              Avtorus TANK Elk Island
+            </h2>
+            <p class="text-[#939697] font-thin">Official dealer</p>
+          </div>
+        </div>
+        <div>
+          <i class="fas fa-phone text-white text-2xl"></i>
+          <label for="PhoneModal"
+            ><i class="fas fa-bars text-white text-2xl"></i
+          ></label>
+        </div>
+      </nav>
+      <!-- Mobile Menu End -->
+
+      <!-- Two Car Image Section Start -->
+      <section
+        class="w-full md:mt-4 flex justify-center items-center flex-col md:relative"
+      >
+        <img
+          src="/assets/images/Two-Car-At-The-Start.png"
+          alt="Two-Car-At-The-Start"
+          loading="lazy"
+          class="hidden md:block"
+        />
+        <img
+          src="/assets/images/Mobile-Two-Car-Image.png"
+          alt="Two-Car-At-The-Start"
+          loading="lazy"
+          class="md:hidden block"
+        />
+        <div class="md:absolute md:w-[70%] mt-2.5 md:mt-0">
+          <p class="text-white text-2xl">We will improve any conditions</p>
+          <h2 class="text-white font-bold text-3xl">TANK 500</h2>
+          <p class="text-[#FF9549] text-2xl">Only 5 cars left!</p>
+          <button
+            class="bg-[#FF9549] w-[345px] md:w-[196px] h-[42px] rounded mt-6 hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+          >
+            Get an offer <i class="fas fa-angle-right"></i>
+          </button>
+        </div>
+      </section>
+      <!-- Two Car Image Section End -->
+
+      <!-- Offer Time Section Start -->
+      <section class="w-full flex justify-center md:mt-4 mt-10">
+        <div
+          class="bg-[#252C2C] md:w-[70%] w-[345px] rounded flex justify-between flex-col md:flex-row items-center md:h-[130px] p-3 gap-4"
+        >
+          <h2 class="text-white font-bold text-2xl gap-2 md:inline hidden">
+            Special offer<br />valid until:
+          </h2>
+
+          <h2 class="text-white font-bold text-2xl gap-2 md:hidden">
+            Special offer valid until:
+          </h2>
+          <div class="flex justify-center items-center md:gap-3 gap-0.5">
+            <!-- First -->
+            <div
+              class="md:w-[90px] md:h-[90px] w-[70px] h-[70px] rounded-full bg-[conic-gradient(from_0deg,#FF9549_300deg,#383838_300deg)] flex justify-center items-center"
+            >
+              <div
+                class="md:w-20 md:h-20 w-[60px] h-[60px] flex justify-center items-center bg-[#252C2C] rounded-full flex-col"
+              >
+                <h2 class="text-white font-bold md:text-4xl text-2xl">3</h2>
+                <p class="text-white font-thin">Day</p>
+              </div>
+            </div>
+            <div class="text-white font-bold md:text-5xl text-2xl">:</div>
+            <!-- First -->
+
+            <!-- Second -->
+            <div
+              class="md:w-[90px] md:h-[90px] w-[70px] h-[70px] rounded-full bg-[conic-gradient(from_0deg,#FF9549_180deg,#383838_180deg)] flex justify-center items-center"
+            >
+              <div
+                class="md:w-20 md:h-20 w-[60px] h-[60px] flex justify-center items-center bg-[#252C2C] rounded-full flex-col"
+              >
+                <h2 class="text-white font-bold md:text-4xl text-2xl">06</h2>
+                <p class="text-white font-thin hidden md:block">Hours</p>
+                <p class="text-white font-thin md:hidden">H</p>
+              </div>
+            </div>
+            <div class="text-white font-bold md:text-5xl text-2xl">:</div>
+            <!-- Second -->
+
+            <!-- Third -->
+            <div
+              class="md:w-[90px] md:h-[90px] w-[70px] h-[70px] rounded-full bg-[conic-gradient(from_0deg,#FF9549_70deg,#383838_70deg)] flex justify-center items-center"
+            >
+              <div
+                class="md:w-20 md:h-20 w-[60px] h-[60px] flex justify-center items-center bg-[#252C2C] rounded-full flex-col"
+              >
+                <h2 class="text-white font-bold md:text-4xl text-2xl">14</h2>
+                <p class="text-white font-thin">Min</p>
+              </div>
+            </div>
+            <div class="text-white font-bold md:text-5xl text-2xl">:</div>
+            <!-- Third -->
+
+            <!-- Fourth -->
+            <div
+              class="md:w-[90px] md:h-[90px] w-[70px] h-[70px] rounded-full bg-[conic-gradient(from_0deg,#FF9549_300deg,#383838_300deg)] flex justify-center items-center"
+            >
+              <div
+                class="md:w-20 md:h-20 w-[60px] h-[60px] flex justify-center items-center bg-[#252C2C] rounded-full flex-col"
+              >
+                <h2 class="text-white font-bold md:text-4xl text-2xl">55</h2>
+                <p class="text-white font-thin">Sec</p>
+              </div>
+            </div>
+          </div>
+          <!-- Fourth -->
+          <button
+            class="bg-[#FF9549] md:w-60 w-full md:h-[50px] h-10 rounded mt-6 hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer relative bottom-3 md:ml-2"
+          >
+            Check the price with benefits <i class="fas fa-angle-right"></i>
+          </button>
+        </div>
+      </section>
+      <!-- Offer Time Section End -->
+
+      <!-- Suggestions Section Start -->
+      <section class="w-full flex justify-center mt-10">
+        <div
+          class="md:w-[70%] w-[345px] flex-col md:flex-row flex justify-center items-center gap-4"
+        >
+          <!-- First -->
+          <div
+            class="border-[#939697] border rounded md:w-76 md:h-full w-full h-20 flex p-2 gap-5 items-center md:items-start"
+          >
+            <i
+              class="fas fa-ribbon text-white text-4xl md:relative md:top-1.5 md:pl-2.5"
+            ></i>
+            <div>
+              <h2 class="text-white font-bold text-[20px] md:mb-2">
+                Official dealer
+              </h2>
+              <p class="text-white md:block hidden">
+                We guarantee high-quality service.
+              </p>
+            </div>
+          </div>
+          <!-- First -->
+
+          <!-- Second -->
+          <div
+            class="border-[#939697] border rounded md:w-76 md:h-full w-full h-20 flex p-2 gap-5 items-center md:items-start"
+          >
+            <i
+              class="fas fa-clock-rotate-left text-white text-4xl md:relative md:top-1.5 md:pl-2.5"
+            ></i>
+            <div>
+              <h2 class="text-white font-bold text-[20px] md:mb-2">
+                Car purchase in 1 day
+              </h2>
+              <p class="text-white md:block hidden">
+                Convenient purchase process, including all paperwork.
+              </p>
+            </div>
+          </div>
+          <!-- Second -->
+
+          <!-- Third -->
+          <div
+            class="border-[#939697] border rounded md:w-76 md:h-full w-full h-20 flex p-2 gap-5 items-center md:items-start"
+          >
+            <i
+              class="fas fa-check-to-slot text-white text-4xl md:relative md:top-1.5 md:pl-2.5"
+            ></i>
+            <div>
+              <h2 class="text-white font-bold text-[20px] md:mb-2">
+                All configurations available
+              </h2>
+              <p class="text-white md:block hidden">
+                Wide selection of configurations, with complete documentation
+                package.
+              </p>
+            </div>
+          </div>
+          <!-- Third -->
+        </div>
+      </section>
+      <!-- Suggestions Section End -->
+
+      <!-- Suggestions Text Start -->
+      <section class="md:w-full flex justify-center mt-15 w-[345px]">
+        <h2 class="text-white font-bold text-3xl hidden md:inline">
+          Reserve your car today and get an additional&nbsp;
+          <h2 class="text-[#FF9549] font-bold text-3xl hidden md:inline">
+            benefit of ₽100,000!
+          </h2>
+        </h2>
+
+        <h2 class="text-white font-bold text-3xl md:hidden text-center">
+          Reserve your car today and get an additional benefit of ₽100,000!
+        </h2>
+      </section>
+      <!-- Suggestions Text End -->
+
+      <!-- Suggestions Cars Start -->
+      <section class="w-full flex justify-center items-center mt-10">
+        <div class="w-[70%] flex justify-center items-center">
+          <div class="flex flex-col justify-center items-center">
+            <img
+              src="/assets/images/Red-Small-Car.png"
+              alt="Red-Small-Car"
+              width="170rem"
+              loading="lazy"
+            />
+            <label class="text-white">TANK 300</label>
+          </div>
+          <div class="flex flex-col justify-center items-center">
+            <img
+              src="/assets/images/White-Small-Car.png"
+              alt="White-Small-Car"
+              width="170rem"
+              loading="lazy"
+            />
+            <label class="text-white">TANK 500</label>
+          </div>
+        </div>
+      </section>
+      <!-- Suggestions Cars End -->
+    </header>
+
+    <!-- Header Section End -->
+
+    <!-- Main Section Start -->
+    <main>
+      <!-- Red Car Section Start -->
+      <section
+        class="bg-[#1C2121] w-full flex justify-center flex-col items-center mt-16 pt-18 pb-18"
+      >
+        <!-- Red Car Image Start -->
+        <div
+          class="md:w-[70%] w-[345px] flex justify-center items-center relative flex-col md:flex-row"
+        >
+          <!-- Description Section Start -->
+          <div class="flex-col gap-10 hidden md:flex">
+            <div>
+              <p class="text-[#FF9549] mb-1">Only at Avtorus!</p>
+              <h2 class="text-white font-bold text-2xl mb-1">TANK 300</h2>
+              <h4 class="text-white font-bold text-[20px]">
+                Trade-In benefit up to ₽450,000
+              </h4>
+              <div
+                class="bg-red-600 rounded text-white w-40 text-center mt-0.5"
+              >
+                <i class="fas fa-triangle-exclamation"></i> Limited offer!
+                <i class="fas fa-triangle-exclamation"></i>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2">
+              <button
+                class="bg-[#FF9549] w-[300px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+              >
+                Check the promotional price <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="border-[#FF9549] border text-white w-[300px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d] cursor-pointer"
+              >
+                Test drive <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="cursor-pointer border-[#FF9549] border text-white w-[300px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+              >
+                Calculate loan <i class="fas fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+          <!-- Description Section End -->
+          <div
+            class="text-[#181818] bg-[#FF9549] rounded-2xl text-center md:w-[140px] w-[100px] md:h-14 absolute top-4 right-28 rotate-12 md:inline hidden"
+          >
+            Only 5 cars left at the special price
+          </div>
+          <div
+            class="text-[#181818] bg-[#FF9549] rounded-2xl text-center w-[100px] absolute -top-4 right-7 rotate-12 md:hidden"
+          >
+            Only 5 cars left at the special price
+          </div>
+          <div class="flex justify-center items-center flex-col md:flex-row">
+            <label for="RedCarModal" class="cursor-pointer">
+              <img
+                src="/assets/images/Red-Big-Car.png"
+                alt="Red-Car"
+                loading="lazy"
+                class="hidden md:inline"
+                id="Display-Image"
+              />
+            </label>
+            <label for="RedCarModal" class="cursor-pointer">
+              <img
+                src="/assets/images/Red-Big-Car.png"
+                alt="Red-Car"
+                loading="lazy"
+                class="md:hidden"
+                id="MDisplay-Image"
+              />
+            </label>
+            <div class="flex md:flex-col gap-2 md:mr-8">
+              <div
+                class="w-8 h-8 bg-[#EF2929] rounded-4xl flex items-center justify-center btn cursor-pointer"
+                data-img="/assets/images/Red-Big-Car.png"
+              >
+                <i class="fas fa-check text-blue-950"></i>
+              </div>
+              <div
+                class="w-8 h-8 bg-[#DF4C30] rounded-4xl flex items-center justify-center btn cursor-pointer"
+                data-img="/assets/images/R-Tomato-Car.png"
+              ></div>
+              <div
+                class="w-8 h-8 bg-[#C6C9CE] rounded-4xl flex items-center justify-center btn cursor-pointer"
+                data-img="/assets/images/R-Gray-Car.png"
+              ></div>
+              <div
+                class="w-8 h-8 bg-[#212329] border border-[#939697] rounded-4xl flex items-center justify-center btn cursor-pointer"
+                data-img="/assets/images/R-Black-Car.png"
+              ></div>
+              <div
+                class="w-8 h-8 bg-[#E6E7E8] rounded-4xl flex items-center justify-center btn cursor-pointer"
+                data-img="/assets/images/R-White-Car.png"
+              ></div>
+            </div>
+          </div>
+          <!-- Description Mobile Section Start -->
+          <div class="flex-col gap-10 md:hidden flex mt-5 md:mt-0">
+            <div>
+              <p class="text-[#FF9549] mb-1">Only at Avtorus!</p>
+              <h2 class="text-white font-bold text-2xl mb-1">TANK 300</h2>
+              <h4 class="text-white font-bold text-[20px]">
+                Trade-In benefit up to ₽450,000
+              </h4>
+              <div
+                class="bg-red-600 rounded text-white md:w-40 w-[345px] text-center mt-0.5"
+              >
+                <i class="fas fa-triangle-exclamation"></i> Limited offer!
+                <i class="fas fa-triangle-exclamation"></i>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2">
+              <button
+                class="bg-[#FF9549] md:w-[300px] w-[345px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+              >
+                Check the promotional price <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="border-[#FF9549] border text-white md:w-[300px] w-[345px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d] cursor-pointer"
+              >
+                Test drive <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="cursor-pointer border-[#FF9549] border text-white md:w-[300px] w-[345px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+              >
+                Calculate loan <i class="fas fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+          <!-- Description Mobile Section End -->
+        </div>
+        <!-- Red Car Image End -->
+
+        <div
+          class="md:w-[70%] w-[345px] flex flex-col justify-center items-center relative overflow-hidden"
+        >
+          <!-- Services Section Start -->
+          <div
+            class="flex justify-center items-center gap-[7px] mt-4 md:h-[90px] flex-col md:flex-row"
+          >
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-check-to-slot text-[#FF9549] text-2xl"></i>
+              <p class="text-white">Cars in stock with vehicle title (PTS)</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-certificate text-[#FF9549] text-2xl"></i>
+              <p class="text-white">support up to 5 years / 150,000 km</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-tag text-[#FF9549] text-2xl"></i>
+              <p class="text-white">We’ll improve any offer</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-percent text-[#FF9549] text-2xl"></i>
+              <p class="text-white">Loan at 0.01% interest</p>
+            </div>
+          </div>
+          <!-- Services Section End -->
+
+          <!-- Red Car Detail Section Start -->
+          <div
+            class="md:flex justify-center items-center gap-2 mt-6 w-full flex-col md:flex-row hidden"
+          >
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/White-Car-1.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/White-Car-2.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/White-Car-3.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/White-Car-4.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/White-Car-5.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <!-- Red Car Detail Section End -->
+        </div>
+      </section>
+      <!-- Red Car Section End -->
+
+      <!-- Gray Car Section Start -->
+      <section
+        class="bg-[#252C2C] w-full flex justify-center flex-col items-center pt-18 pb-18"
+      >
+        <div
+          class="md:w-[70%] flex justify-center items-center relative flex-col md:flex-row"
+        >
+          <!-- Gray Car Image Section Start -->
+          <div
+            class="flex justify-center items-center relative flex-col md:flex-row"
+          >
+            <label for="GrayCarModal" class="cursor-pointer">
+              <img
+                src="/assets/images/Gray-Car.png"
+                alt="Red-Car"
+                loading="lazy"
+                class="md:hidden"
+                width="500px"
+                id="GDisplay-Image"
+              />
+            </label>
+            <div
+              class="text-[#181818] bg-[#FF9549] rounded-2xl text-center w-[140px] h-14 absolute top-4 right-8 rotate-12 hidden md:inline"
+            >
+              Only 5 cars left at the special price
+            </div>
+            <div
+              class="text-[#181818] bg-[#FF9549] rounded-2xl text-center md:w-[140px] w-[100px] md:h-14 absolute top-1 right-2 rotate-12 md:hidden"
+            >
+              Only 5 cars left at the special price
+            </div>
+            <div class="flex md:flex-col gap-2 md:ml-8 mb-4 md:mb-0">
+              <div
+                class="w-8 h-8 bg-[#B0A798] rounded-4xl flex items-center justify-center Gbtn cursor-pointer"
+                data-img="/assets/images/Gray-Car.png"
+              >
+                <i class="fas fa-check text-blue-950"></i>
+              </div>
+              <div
+                class="w-8 h-8 bg-[#C6C9CE] rounded-4xl flex items-center justify-center Gbtn cursor-pointer"
+                data-img="/assets/images/G-RealGray-Car.png"
+              ></div>
+              <div
+                class="w-8 h-8 bg-[#212329] border border-[#939697] rounded-4xl flex items-center justify-center Gbtn cursor-pointer"
+                data-img="/assets/images/G-Black-Car.png"
+              ></div>
+              <div
+                class="w-8 h-8 bg-[#E6E7E8] rounded-4xl flex items-center justify-center Gbtn cursor-pointer"
+                data-img="/assets/images/G-White-Car.png"
+              ></div>
+            </div>
+            <label for="GrayCarModal" class="cursor-pointer">
+              <img
+                src="/assets/images/Gray-Car.png"
+                alt="Red-Car"
+                loading="lazy"
+                class="hidden md:inline"
+                id="GMDisplay-Image"
+              />
+            </label>
+          </div>
+          <!-- Gray Car Image Section End -->
+
+          <!-- Description Section Start -->
+          <div class="flex flex-col gap-10">
+            <div>
+              <p class="text-[#FF9549] mb-1">Only at Avtorus!</p>
+              <h2 class="text-white font-bold text-2xl mb-1">TANK 300</h2>
+              <h4 class="text-white font-bold text-[20px]">
+                Trade-In benefit up to ₽450,000
+              </h4>
+              <div
+                class="bg-red-600 rounded text-white md:w-40 w-[345px] text-center mt-0.5"
+              >
+                <i class="fas fa-triangle-exclamation"></i> Limited offer!
+                <i class="fas fa-triangle-exclamation"></i>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2">
+              <button
+                class="bg-[#FF9549] md:w-[300px] w-[345px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+              >
+                Check the promotional price <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="border-[#FF9549] border text-white md:w-[300px] w-[345px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d] cursor-pointer"
+              >
+                Test drive <i class="fas fa-angle-right"></i>
+              </button>
+              <button
+                class="cursor-pointer border-[#FF9549] border text-white md:w-[300px] w-[345px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+              >
+                Calculate loan <i class="fas fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+          <!-- Description Section End -->
+        </div>
+        <div
+          class="md:w-[70%] w-[345px] flex flex-col justify-center items-center relative overflow-hidden"
+        >
+          <!-- Services Section Start -->
+          <div
+            class="flex justify-center items-center gap-[7px] mt-4 md:h-[90px] flex-col md:flex-row"
+          >
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-check-to-slot text-[#FF9549] text-2xl"></i>
+              <p class="text-white">Cars in stock with vehicle title (PTS)</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-certificate text-[#FF9549] text-2xl"></i>
+              <p class="text-white">support up to 5 years / 150,000 km</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-tag text-[#FF9549] text-2xl"></i>
+              <p class="text-white">We’ll improve any offer</p>
+            </div>
+            <div
+              class="bg-[#181818] rounded-2xl flex md:justify-center items-center gap-6 w-[345px] md:w-[25%] h-full p-4"
+            >
+              <i class="fas fa-percent text-[#FF9549] text-2xl"></i>
+              <p class="text-white">Loan at 0.01% interest</p>
+            </div>
+          </div>
+          <!-- Services Section End -->
+
+          <!-- Gray Car Detail Section Start -->
+          <div
+            class="md:flex justify-center items-center gap-2.5 mt-6 w-full md:flex-row flex-col hidden"
+          >
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/Gray-Car-1.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/Gray-Car-2.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/Gray-Car-3.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/Gray-Car-4.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="rounded-2xl overflow-hidden flex justify-center items-center md:w-[20%] w-full h-[150px]"
+            >
+              <img
+                src="/assets/images/Gray-Car-5.png"
+                alt=""
+                class="object-cover w-full h-full"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <!-- Gray Car Detail Section End -->
+        </div>
+      </section>
+      <!-- Gray Car Section End -->
+
+      <!-- Select Configuration Section Start -->
+      <section class="w-full flex justify-center flex-col items-center mt-16">
+        <div
+          class="md:w-[70%] w-[345px] flex justify-center flex-col items-center overflow-hidden"
+        >
+          <h2 class="font-bold text-3xl text-white mb-6">
+            Select the configuration
+          </h2>
+          <div
+            class="flex flex-col md:flex-row justify-center items-center gap-[15px] w-full"
+          >
+            <div class="md:w-[32.2%]">
+              <label class="text-[#939697]">Model</label>
+              <div
+                class="relative md:w-full w-[345px] h-[52px] flex items-center justify-center"
+              >
+                <i
+                  class="fas fa-angle-down text-[#939697] absolute right-4"
+                ></i>
+                <select
+                  class="w-full h-[52px] rounded bg-[#252C2C] border border-[#939697] appearance-none text-white"
+                >
+                  <option value="" class="text-white"></option>
+                </select>
+              </div>
+            </div>
+            <div class="md:w-[32.2%]">
+              <label class="text-[#939697]">Configuration</label>
+              <div
+                class="relative md:w-full w-[345px] h-[52px] flex items-center justify-center"
+              >
+                <i
+                  class="fas fa-angle-down text-[#939697] absolute right-4"
+                ></i>
+                <select
+                  class="w-full h-[52px] rounded bg-[#252C2C] border border-[#939697] appearance-none text-white"
+                >
+                  <option value="" class="text-white"></option>
+                </select>
+              </div>
+            </div>
+            <div class="md:w-[32.2%]">
+              <label class="text-[#939697]">Engine</label>
+              <div
+                class="relative md:w-full w-[345px] h-[52px] flex items-center justify-center"
+              >
+                <i
+                  class="fas fa-angle-down text-[#939697] absolute right-4"
+                ></i>
+                <select
+                  class="w-full h-[52px] rounded bg-[#252C2C] border border-[#939697] appearance-none p-2 text-white"
+                >
+                  <option value="" class="text-white"></option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Select Configuration Section End -->
+
+      <!-- Car Offer Section Start -->
+      <section
+        class="w-full flex justify-center flex-col items-center mt-7 overflow-hidden"
+      >
+        <div
+          class="md:w-[70%] w-[345px] flex justify-center flex-col items-center gap-3"
+        >
+          <!-- First -->
+          <div
+            class="w-full border flex-col md:flex-row flex justify-center items-center border-[#939697] p-3 md:h-56 md:pl-5 pt-5 rounded"
+          >
+            <div class="md:w-[500px] w-[430px]">
+              <img src="/assets/images/Gray_Car.png" alt="" loading="lazy" />
+            </div>
+            <div
+              class="flex items-center justify-center relative flex-col md:flex-row"
+            >
+              <div class="flex justify-center flex-col mb-12">
+                <div>
+                  <h2 class="font-bold text-2xl text-white">TANK 300</h2>
+                  <p class="font-thin text-[#939697]">
+                    2.0 L. Gasoline, All-Wheel Drive, Automatic Transmission
+                  </p>
+                </div>
+                <div class="mt-7">
+                  <del class="font-bold text-[20px] text-white"
+                    >3 649 000 ₽</del
+                  >
+                  <div class="flex flex-col md:flex-row">
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1"
+                    >
+                      <i class="fas fa-tag text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Trade-in benefit up to 450,000 ₽
+                      </p>
+                    </div>
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1 md:left-72"
+                    >
+                      <i class="fas fa-gift text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Free ceramic coating included!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex flex-col justify-center items-center gap-2 md:relative md:bottom-10"
+              >
+                <button
+                  class="bg-[#FF9549] md:w-[300px] w-[330px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+                >
+                  Test drive <i class="fas fa-angle-right"></i>
+                </button>
+                <button
+                  class="cursor-pointer border-[#FF9549] border text-white md:w-[300px] w-[330px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+                >
+                  Get an offer <i class="fas fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- First -->
+
+          <!-- Second -->
+          <div
+            class="w-full border flex-col md:flex-row flex justify-center items-center border-[#939697] p-3 md:h-56 md:pl-5 pt-5 rounded"
+          >
+            <div class="md:w-[500px] w-[430px]">
+              <img src="/assets/images/Gray_Car.png" alt="" loading="lazy" />
+            </div>
+            <div
+              class="flex items-center justify-center relative flex-col md:flex-row"
+            >
+              <div class="flex justify-center flex-col mb-12">
+                <div>
+                  <h2 class="font-bold text-2xl text-white">TANK 300</h2>
+                  <p class="font-thin text-[#939697]">
+                    2.0 L. Gasoline, All-Wheel Drive, Automatic Transmission
+                  </p>
+                </div>
+                <div class="mt-7">
+                  <del class="font-bold text-[20px] text-white"
+                    >3 649 000 ₽</del
+                  >
+                  <div class="flex flex-col md:flex-row">
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1"
+                    >
+                      <i class="fas fa-tag text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Trade-in benefit up to 450,000 ₽
+                      </p>
+                    </div>
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1 md:left-72"
+                    >
+                      <i class="fas fa-gift text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Free ceramic coating included!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex flex-col justify-center items-center gap-2 md:relative md:bottom-10"
+              >
+                <button
+                  class="bg-[#FF9549] md:w-[300px] w-[330px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+                >
+                  Test drive <i class="fas fa-angle-right"></i>
+                </button>
+                <button
+                  class="cursor-pointer border-[#FF9549] border text-white md:w-[300px] w-[330px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+                >
+                  Get an offer <i class="fas fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Second -->
+
+          <!-- Third -->
+          <div
+            class="w-full border flex-col md:flex-row flex justify-center items-center border-[#939697] p-3 md:h-56 md:pl-5 pt-5 rounded"
+          >
+            <div class="md:w-[500px] w-[430px]">
+              <img src="/assets/images/Gray_Car.png" alt="" loading="lazy" />
+            </div>
+            <div
+              class="flex items-center justify-center relative flex-col md:flex-row"
+            >
+              <div class="flex justify-center flex-col mb-12">
+                <div>
+                  <h2 class="font-bold text-2xl text-white">TANK 300</h2>
+                  <p class="font-thin text-[#939697]">
+                    2.0 L. Gasoline, All-Wheel Drive, Automatic Transmission
+                  </p>
+                </div>
+                <div class="mt-7">
+                  <del class="font-bold text-[20px] text-white"
+                    >3 649 000 ₽</del
+                  >
+                  <div class="flex flex-col md:flex-row">
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1"
+                    >
+                      <i class="fas fa-tag text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Trade-in benefit up to 450,000 ₽
+                      </p>
+                    </div>
+                    <div
+                      class="md:absolute flex md:justify-center items-center gap-1 md:left-72"
+                    >
+                      <i class="fas fa-gift text-[#FF9549]"></i>
+                      <p class="font-thin text-white">
+                        Free ceramic coating included!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex flex-col justify-center items-center gap-2 md:relative md:bottom-10"
+              >
+                <button
+                  class="bg-[#FF9549] md:w-[300px] w-[330px] h-[52px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+                >
+                  Test drive <i class="fas fa-angle-right"></i>
+                </button>
+                <button
+                  class="cursor-pointer border-[#FF9549] border text-white md:w-[300px] w-[330px] h-[52px] rounded hover:border-[#ff9549d7] active:border-[#ff95499d]"
+                >
+                  Get an offer <i class="fas fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Third -->
+        </div>
+
+        <button
+          class="md:w-[155px] w-[345px] h-12 border border-[#939697] text-white rounded md:rounded-2xl mt-6 cursor-pointer"
+        >
+          Load more
+        </button>
+      </section>
+      <!-- Car Offer Section End -->
+
+      <!-- Gift Car Section Start -->
+      <section class="w-full flex justify-center items-center md:mt-32 mt-20">
+        <div
+          class="md:w-[70%] flex-col md:flex-row flex justify-center items-center gap-28 overflow-hidden"
+        >
+          <div class="md:w-[50%] w-[345px] rounded-2xl overflow-hidden">
+            <img src="/assets/images/Gift-Car.png" alt="" />
+          </div>
+          <div class="md:w-[40%] w-[345px] flex flex-col gap-10">
+            <h2 class="font-bold text-4xl text-white">
+              Trade-in exchange on favorable terms
+            </h2>
+            <button
+              class="bg-[#FF9549] md:w-[200px] w-[345px] h-[52px] hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer rounded"
+            >
+              Submit an application <i class="fas fa-angle-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Gift Car Section End -->
+
+      <!-- One Red Car Image Section Start -->
+      <section class="w-full mt-14 mb-14">
+        <div
+          class="md:h-[300px] h-[400px] w-full bg-[url(/assets/images/One-Red-Car-Big.png)] bg-center bg-cover flex justify-center items-center"
+        >
+          <div class="relative md:bottom-16 md:w-[70%]">
+            <div>
+              <h2 class="font-bold text-4xl text-white">Submit a request</h2>
+              <p class="text-white mt-3">…and get approved in just 1 day!</p>
+            </div>
+            <div class="relative">
+              <div
+                class="flex justify-center items-center gap-4 md:absolute md:left-0 flex-col md:flex-row"
+              >
+                <div class="flex flex-col mb-2 mt-10">
+                  <label class="text-[#939697]">Phone</label>
+                  <input
+                    type="text"
+                    class="md:w-[316px] w-[345px] h-[52px] rounded bg-[#252C2C] border border-[#939697] text-white"
+                  />
+                </div>
+                <button
+                  class="bg-[#FF9549] md:w-[200px] w-[345px] h-[52px] hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer rounded relative top-7"
+                >
+                  Send request <i class="fas fa-angle-right"></i>
+                </button>
+              </div>
+              <div
+                class="flex justify-center items-center gap-1 absolute left-0 top-[120px]"
+              >
+                <input type="checkbox" />
+                <p class="text-white">
+                  I agree to the processing of personal data.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- One Red Car Image Section End -->
+
+      <!-- Personalized Offer Section Start -->
+      <section
+        class="md:w-full m-auto md:m-0 rounded w-[345px] flex justify-center items-center flex-col md:flex-row"
+      >
+        <div
+          class="md:w-[70%] bg-[#1C2121]/45 flex justify-center items-center md:justify-between flex-col md:flex-row md:p-7 rounded"
+        >
+          <div class="flex flex-col gap-12">
+            <h2 class="text-4xl text-white font-bold">
+              Personalized offer<br />for corporate clients
+            </h2>
+            <button
+              class="bg-[#FF9549] md:w-[200px] w-[330px] h-[52px] hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer rounded"
+            >
+              Submit an application <i class="fas fa-angle-right"></i>
+            </button>
+          </div>
+          <div class="flex justify-center items-center gap-4 p-2.5 md:p-0">
+            <div class="w-[140px] h-[140px] overflow-hidden rounded-[100%]">
+              <img
+                src="/assets/images/Women.png"
+                alt="Women"
+                class="scale-150 translate-y-4"
+              />
+            </div>
+            <div>
+              <h2 class="text-2xl text-white font-bold">Tatyana Sannikova</h2>
+              <p class="text-[#939697] font-thin">
+                Corporate Sales Department of AVTORUS
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Personalized Offer Section End -->
+    </main>
+    <!-- Main Section End -->
+
+    <!-- Footer Section Start -->
+    <footer>
+      <!-- Map Section Start -->
+      <section class="w-full mt-14 flex justify-center items-center relative">
+        <div class="absolute md:bottom-[200px] bottom-[180px]">
+          <div class="rounded-2xl overflow-hidden z-100! relative">
+            <img src="/assets/images/Orange-Logo.png" alt="" width="47px" />
+          </div>
+          <div
+            class="w-[13px] h-[13px] rotate-45 bg-[#FF9549] relative left-[17px] bottom-2"
+          ></div>
+        </div>
+        <div class="md:w-[70%]">
+          <div
+            class="bg-[url(/assets/images/Map.png)] bg-center bg-cover md:bg-contain w-[345px] md:w-full md:h-[408px] rounded h-[375px] p-6"
+          >
+            <div
+              class="bg-[#1C2121]/90 flex justify-between p-7 relative top-60 rounded-2xl flex-col md:flex-row"
+            >
+              <div class="flex justify-center gap-5 flex-col md:flex-row">
+                <div>
+                  <p class="text-[#939697] font-thin">Address</p>
+                  <h2 class="text-2xl text-white font-bold">
+                    Yaroslavskoye Highway,<br />Property 2B, Building 3 (MKAD,
+                    95th km)
+                  </h2>
+                </div>
+                <div>
+                  <p class="text-[#939697] font-thin">Phone</p>
+                  <h2 class="text-2xl text-white font-bold">
+                    +7 (999) 999-99-99
+                  </h2>
+                  <div class="flex gap-1 items-center">
+                    <div class="w-1.5 h-1.5 bg-[#00D154] rounded-4xl"></div>
+                    <p class="text-[#939697] font-thin">We are in touch</p>
+                  </div>
+                </div>
+                <div>
+                  <p class="text-[#939697] font-thin">Hours of operation</p>
+                  <h2 class="text-2xl text-white font-bold">
+                    Daily from 09:00 to 21:00
+                  </h2>
+                </div>
+              </div>
+              <button
+                class="bg-[#FF9549] md:w-[200px] w-[242px] h-[52px] hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer rounded md:relative left-3 top-8 mt-3 md:mt-0"
+              >
+                Request a call <i class="fas fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Map Section End -->
+
+      <!-- Paragraph Section Start -->
+      <section
+        class="w-full md:mt-20 mt-[470px] flex justify-center items-center"
+      >
+        <div class="md:w-[70%] w-[345px]">
+          <p class="text-white font-bold">
+            Engine <i class="fas fa-angle-down text-white font-bold"></i>
+          </p>
+          <p class="text-[#939697] mt-7">
+            TANK 300 for 3,799,000 RUB including incentives. The price for the
+            TANK 300 model in the Adventure trim with a 2.0T 4WD engine,
+            manufactured in 2023, white color, includes a trade-in benefit of
+            300,000 RUB. Used vehicles are accepted for trade-in if they have
+            been owned and registered with the traffic police (GIBDD) for at
+            least 6 months (for vehicles of the TANK, Haval, and Great Wall
+            brands — at least 3 months) prior to the trade-in. To confirm the
+            ownership period of the vehicle being traded in, the owner must
+            provide a copy of the vehicle passport (PTS), registration
+            certificate (STS), or a vehicle registration card from the GIBDD
+            with a stamp and signature. Please check with TANK AVTORUS sales
+            managers for details. This offer is limited, not a public offer, and
+            valid from April 1, 2024.
+          </p>
+        </div>
+      </section>
+      <!-- Paragraph Section End -->
+
+      <section class="w-full flex justify-center mt-12 mb-12">
+        <div class="md:w-[70%] w-[345px] h-0.5 bg-[#FFFFFF33]"></div>
+      </section>
+
+      <!-- Footer Description Section Start -->
+      <section class="w-full flex justify-center items-center">
+        <div
+          class="md:w-[70%] w-[345px] flex-col md:flex-row flex justify-between items-center"
+        >
+          <!-- First Part -->
+          <div class="flex flex-col gap-10 mb-20 md:mb-0">
+            <div>
+              <h2 class="text-2xl text-white font-bold">
+                Avtorus TANK Losiny Ostrov
+              </h2>
+              <p class="text-[#939697] font-thin">Official dealer</p>
+            </div>
+            <div>
+              <p class="text-[#939697] font-thin">
+                <i class="fas fa-location-dot text-[#939697]"></i> Yaroslavskoye
+                Highway, Building 2B, Structure 3 (MKAD, 95 km)
+              </p>
+            </div>
+            <div>
+              <p class="text-[#939697] font-thin">Official dealer</p>
+              <h2 class="text-2xl text-white font-bold">
+                LLC A AVTORUS MYTISHCHI
+              </h2>
+            </div>
+          </div>
+          <!-- Second Part -->
+          <div
+            class="flex flex-col justify-center items-center gap-4 relative bottom-14"
+          >
+            <div
+              class="flex justify-center items-center gap-3 flex-col md:flex-row"
+            >
+              <div class="md:inline hidden">
+                <p class="text-white text-xl">+7 (999) 999-99-99</p>
+                <div class="flex gap-1 items-center">
+                  <div class="w-1.5 h-1.5 bg-[#00D154] rounded-4xl"></div>
+                  <p class="text-[#00D154] font-thin">We are in touch</p>
+                </div>
+              </div>
+              <button
+                class="bg-[#FF9549] md:w-[196px] w-[345px] h-[42px] rounded-2xl hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer"
+              >
+                <i class="fas fa-phone"></i> Request a call
+              </button>
+            </div>
+            <div class="flex gap-6 flex-col md:flex-row">
+              <p class="text-white font-thin">
+                <i class="fas fa-gear text-[#FF9549]"></i> Book a service
+                appointment
+              </p>
+              <p class="text-white font-thin">
+                <i class="fab fa-cloudscale text-[#FF9549]"></i> Test drive
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Footer Description Section End -->
+
+      <section class="w-full flex justify-center mt-12 md:mb-4">
+        <div class="md:w-[70%] w-[345px] h-0.5 bg-[#FFFFFF33]"></div>
+      </section>
+
+      <!-- The End Section Start -->
+      <section class="w-full flex justify-center">
+        <div
+          class="md:w-[70%] w-[345px] flex items-center md:justify-between flex-col md:flex-row"
+        >
+          <p class="font-bold text-[#939697] mb-6 md:mb-0">
+            © 2025, AVTORUS TANK
+          </p>
+          <div class="flex justify-center items-center gap-7">
+            <p class="font-bold text-[#939697]">Legal information</p>
+            <p class="font-bold text-[#939697]">Promotion terms</p>
+          </div>
+        </div>
+      </section>
+      <!-- The End Section End -->
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Phone Modal Start -->
+    <input type="checkbox" class="peer hidden" id="PhoneModal" />
+    <aside
+      class="bg-[#00000038] hidden overflow-hidden w-full h-full peer-checked:flex md:peer-checked:p-2 justify-center items-center z-50! top-0 left-0 fixed backdrop-blur-sm rounded"
+    >
+      <section class="bg-[#181818] md:w-[500px] w-full h-full p-2">
+        <section class="flex items-center justify-between">
+          <div class="flex justify-center items-center gap-2">
+            <div>
+              <img src="/assets/images/Black-Logo.png" alt="" width="54px" />
+            </div>
+            <div>
+              <h2 class="text-white font-bold text-[20px]">
+                Avtorus TANK Elk Island
+              </h2>
+              <p class="text-[#939697] font-thin">Official dealer</p>
+            </div>
+          </div>
+          <div>
+            <i class="fas fa-phone text-white text-2xl"></i>
+            <label for="PhoneModal" class="cursor-pointer"
+              ><i class="fas fa-x text-white text-2xl"></i
+            ></label>
+          </div>
+        </section>
+        <div class="mt-12 mb-9">
+          <p class="text-white text-4xl">+7 (999) 999-99-99</p>
+          <div class="flex gap-1 items-center">
+            <div class="w-1.5 h-1.5 bg-[#00D154] rounded-4xl"></div>
+            <p class="text-[#00D154] font-thin">We are in touch</p>
+          </div>
+        </div>
+        <div>
+          <p class="text-[#939697] font-thin">
+            <i class="fas fa-location-dot text-[#FF9549]"></i>
+            Yaroslavskoye Highway, Building 2B, Structure 3 (MKAD, 95 km)
+          </p>
+        </div>
+        <div class="mt-2">
+          <p class="text-[#939697] font-thin">
+            <i class="fas fa-clock text-[#FF9549]"></i>
+            Daily from 09:00 to 21:00
+          </p>
+        </div>
+        <button
+          class="bg-[#FF9549] md:w-[470px] w-[345px] h-[42px] rounded hover:bg-[#ff9549e8] active:bg-[#ff9549d7] cursor-pointer mb-6 mt-12"
+        >
+          <i class="fas fa-phone"></i> Request a call
+        </button>
+        <div class="flex flex-col items-center justify-center gap-2">
+          <p class="text-white font-thin">
+            <i class="fas fa-gear text-[#FF9549]"></i> Book a service
+            appointment
+          </p>
+          <p class="text-white font-thin">
+            <i class="fab fa-cloudscale text-[#FF9549]"></i> Test drive
+          </p>
+        </div>
+      </section>
+    </aside>
+    <!-- Phone Modal End -->
+
+    <!-- Gray Car Modal Start -->
+    <section>
+      <input type="checkbox" id="GrayCarModal" class="peer hidden" />
+      <aside
+        class="bg-[#00000038] overflow-hidden w-full h-0 peer-checked:h-full flex justify-center items-center peer-checked:p-10 fixed z-50! top-0 left-0 backdrop-blur-sm flex-col"
+      >
+        <label
+          for="GrayCarModal"
+          class="cursor-pointer z-50"
+          id="Gray-Car-Image"
+          ><i class="fas fa-x text-3xl text-white absolute top-3 right-3"></i
+        ></label>
+        <div class="overflow-hidden h-auto w-auto">
+          <img
+            src="/assets/images/Gray-Car.png"
+            class="object-contain w-full h-full rounded-4xl!"
+            alt=""
+            id="IDisplay-Image"
+          />
+        </div>
+        <div
+          class="w-full max-w-3xl overflow-x-auto whitespace-nowrap p-4 md:flex justify-center items-center gap-4 md:overflow-x-visible"
+        >
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/G-image1.png"
+              alt=""
+              class="object-cover w-full h-[150px] Image-btn shrink-0"
+              loading="lazy"
+              data-img="/assets/images/G-image1.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/G-image2.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 Image-btn"
+              loading="lazy"
+              data-img="/assets/images/G-image2.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/G-image3.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 Image-btn"
+              loading="lazy"
+              data-img="/assets/images/G-image3.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/G-image4.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 Image-btn"
+              loading="lazy"
+              data-img="/assets/images/G-image4.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/G-image5.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 Image-btn"
+              loading="lazy"
+              data-img="/assets/images/G-image5.png"
+            />
+          </div>
+        </div>
+      </aside>
+    </section>
+    <!-- Gray Car Modal End -->
+
+    <!-- Red Car Modal Start -->
+    <section>
+      <input type="checkbox" id="RedCarModal" class="peer hidden" />
+      <aside
+        class="bg-[#00000038] overflow-hidden w-full h-0 peer-checked:h-full flex justify-between items-center flex-col peer-checked:p-10 fixed z-50! top-0 left-0 backdrop-blur-sm"
+      >
+        <label for="RedCarModal" class="cursor-pointer z-50" id="Red-Car-Image"
+          ><i class="fas fa-x text-3xl text-white absolute top-3 right-3"></i
+        ></label>
+        <div class="overflow-hidden h-auto w-auto">
+            <img
+            src="/assets/images/Red-Big-Car.png"
+            class="object-contain w-full h-full rounded-4xl!"
+            alt=""
+            id="IRDisplay-Image"
+          />
+        </div>
+        <div
+          class="w-full max-w-3xl overflow-x-auto whitespace-nowrap p-4 md:flex justify-center items-center gap-4 md:overflow-x-visible absolute md:static"
+        >
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/White-Car-1.png"
+              alt=""
+              class="object-cover w-full h-[150px] RImage-btn shrink-0"
+              loading="lazy"
+              data-img="/assets/images/White-Car-1.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/White-Car-2.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 RImage-btn"
+              loading="lazy"
+              data-img="/assets/images/White-Car-2.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/White-Car-3.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 RImage-btn"
+              loading="lazy"
+              data-img="/assets/images/White-Car-3.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/White-Car-4.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 RImage-btn"
+              loading="lazy"
+              data-img="/assets/images/White-Car-4.png"
+            />
+          </div>
+          <div
+            class="rounded-2xl overflow-hidden inline-block w-[150px] shrink-0 cursor-pointer"
+          >
+            <img
+              src="/assets/images/White-Car-5.png"
+              alt=""
+              class="object-cover w-full h-[150px] shrink-0 RImage-btn"
+              loading="lazy"
+              data-img="/assets/images/White-Car-5.png"
+            />
+          </div>
+        </div>
+      </aside>
+    </section>
+    <!-- Red Car Modal End -->
+
+    <script src="/assets/js/Index.js"></script>
+  </body>
+</html>

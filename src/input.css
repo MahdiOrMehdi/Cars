@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Kadwa;
+    src: url(/assets/fonts/Kadwa-Font/Sansation-Regular.ttf);
+}
+
+@layer base{
+    html{
+        @apply h-full m-0 p-0;
+    }
+}
